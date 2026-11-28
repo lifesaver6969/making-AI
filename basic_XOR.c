@@ -16,7 +16,7 @@ float N1,N2,N3;
 
 int fire(float sum , float treshold){
     float a;
-    a= 1/(exp(-(sum-treshold)));
+    a= sum>=treshold;
     return a;
 }
 
